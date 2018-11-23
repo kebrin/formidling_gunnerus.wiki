@@ -21,3 +21,8 @@
 ### VR
 
 [Samarbeid med nydannet NTNU VR lab](https://twitter.com/NTNU_UB/status/1057931924243693568)
+
+---
+### Bruk av IIIF til manuskripter
+
+[Universitetsbiblioteket i Toronto sin løsning for å imøtekomme spesielle behov](https://digitaltoolsmss.library.utoronto.ca/)
