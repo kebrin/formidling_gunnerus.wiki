@@ -24,7 +24,7 @@
 ---
 ### VR
 
-[Samarbeid med nydannet NTNU VR lab](https://twitter.com/NTNU_UB/status/1057931924243693568)
+[Samarbeid med nydannet NTNU VR/AR/MR lab](https://twitter.com/NTNU_UB/status/1057931924243693568)
 
 [Det er ikke **bare** bøker og bilder vi digitaliserer!](https://sketchfab.com/models/782adf7cd7624947ad0234bb2dd508cb)
 
