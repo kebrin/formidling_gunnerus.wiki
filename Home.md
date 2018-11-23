@@ -27,4 +27,3 @@
 
 [Universitetsbiblioteket i Toronto sin løsning for å imøtekomme spesielle behov](https://digitaltoolsmss.library.utoronto.ca/)
 ![**Viscoll**; et verktøy for å formidle codex](https://digitaltoolsmss.library.utoronto.ca/sites/digitaltoolsmss-edit.library.utoronto.ca/files/screenshot_viscoll_v5.png)
-![IIIF ved UB Toronto](https://play.library.utoronto.ca/download/sZcJP7mxhBDt)
