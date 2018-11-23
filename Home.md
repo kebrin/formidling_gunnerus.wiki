@@ -3,7 +3,7 @@
 ### Sosiale Medier
 [Rar-Torsdag: Et lite dykk i alt det merkelige som rører seg i magasinet](https://www.facebook.com/search/top/?q=rar-torsdag)
 
-[Slektsforskning slår også an](https://www.facebook.com/NTNUUB2/photos/a.477956648923361/1418040788248271/?type=3&theater)
+[Slektsforskning slår fort an](https://www.facebook.com/NTNUUB2/photos/a.477956648923361/1418040788248271/?type=3&theater)
 
 [Vår lille blå](https://www.facebook.com/NTNUUB2/photos/pcb.1401157509936599/1401156983269985/?type=3&__tn__=HH-R&eid=ARAds3tlpLHBXn9e00QMl4WZJDAmGWO-20bAADHghMarGhaoi-0q7M3S00YeXnQrexdzDTxUrkkrWqZo&__xts__%5B0%5D=68.ARAzCXRlCdj-YfrwZAcmc5XtxWi0yOpXa7HEckzI3ZfCfllCHsxwA6RQJ28gOhe61dX6rYHHBT8tygCkwM8ZJDaFDQKimsrQ5vb_iX6AOEInvRwDkwogqCLBYVUUEFpOZRwiTPweoYcuvr0hHjmNoiAnuNcVHNLDpsllbI_SQSPaLh-wNqiM51APrOuKM__KnzpyDuKrWNrXIz4WuNLxxtfFVbya5SgkgBVT5Zwxdd-bCoG16BWkeqHMTBgSkFGXdeQ48MFdtQZvsgg0xTSN-Xkd7GmTiIy951dcPTDbe_OBrR2hPu4PruWaC5Osy6yJ60QO9I4seEq52wFxrZZPbim4hg)
 
